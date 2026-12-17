@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>helmz.stu</title>
+  <rect width="32" height="32" fill="#222321"/>
+  <path d="M8 6.5V25.5M8 17.2C8 13.9 10.3 12 13.4 12C16.6 12 18.6 13.9 18.6 17.2V25.5" fill="none" stroke="#E8E5DD" stroke-width="3.6"/>
+  <rect x="21.8" y="21.9" width="3.6" height="3.6" fill="#C52828"/>
+</svg>
